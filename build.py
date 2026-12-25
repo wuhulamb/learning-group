@@ -200,9 +200,12 @@ article h1 {
   letter-spacing: 0.02em;
 }
 article h2 {
-  margin: 36px 0 12px;
-  font-size: 22px;
-  letter-spacing: 0.01em;
+  margin: 0;
+  padding: 1.5rem 0 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.75rem;
+  letter-spacing: 0;
 }
 article h3 {
   margin: 28px 0 10px;
@@ -210,10 +213,14 @@ article h3 {
   color: var(--muted);
 }
 article p {
-  margin: 0 0 18px;
-  font-size: 17px;
+  margin: 0;
+  font-size: 1rem;
   line-height: 1.9;
   text-align: justify;
+  text-indent: 2em;
+}
+article p + p {
+  margin-top: 0.5rem;
 }
 article ul, article ol {
   margin: 0 0 18px;
