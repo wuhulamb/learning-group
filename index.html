@@ -67,10 +67,34 @@ a.session:hover {
   color: var(--accent);
   font-variant-numeric: tabular-nums;
 }
-.title {
+.info {
   flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.title {
   font-size: 18px;
   font-weight: 600;
+}
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.meta svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  opacity: 0.8;
 }
   </style>
 </head>
@@ -83,7 +107,25 @@ a.session:hover {
     <section class="sessions" aria-label="分享列表">
       <a class="session" href="01/index.html">
         <span class="num">01</span>
-        <span class="title">Agent 使用与开发实践</span>
+        <span class="info">
+          <span class="title">Agent 使用与开发实践</span>
+          <span class="meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="4"></circle>
+                <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"></path>
+              </svg>
+              xsy
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="16" rx="2"></rect>
+                <path d="M16 3v4M8 3v4M3 11h18"></path>
+              </svg>
+              2026年12月23日
+            </span>
+          </span>
+        </span>
       </a>
     </section>
   </main>

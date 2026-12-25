@@ -6,7 +6,7 @@
 
 | 目录 | 主题 |
 | --- | --- |
-| [`01/`](01/) | [Agent 使用与开发实践](01/index.html) |
+| [`01/`](01/) | [Agent 使用与开发实践](https://wuhulamb.github.io/learning-group/01/index.html) |
 
 ## 构建
 
