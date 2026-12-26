@@ -45,6 +45,10 @@ main {
 }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
+.back {
+  margin-bottom: 24px;
+  font-size: 15px;
+}
 
 @media (max-width: 640px) {
   body {
@@ -312,6 +316,7 @@ def course_page(title: str, body_html: str) -> str:
 </head>
 <body>
   <main>
+    <nav class="back"><a href="../index.html">← 返回首页</a></nav>
     <article>
 {body_html}
     </article>
