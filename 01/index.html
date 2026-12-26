@@ -30,6 +30,12 @@ main {
 }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
+
+@media (max-width: 640px) {
+  body {
+    padding: 40px 20px;
+  }
+}
 article h1 {
   margin: 0 0 24px;
   font-size: 32px;
@@ -109,6 +115,23 @@ article hr {
   border-top: 1px solid var(--border);
 }
 article img { max-width: 100%; height: auto; border-radius: 8px; }
+
+/* 手机屏幕：正文字号适度放大，阅读更轻松 */
+@media (max-width: 640px) {
+  article p {
+    font-size: 17px;
+    line-height: 2;
+  }
+  article ul, article ol {
+    font-size: 17px;
+  }
+  article table {
+    font-size: 16px;
+  }
+  article pre {
+    font-size: 15px;
+  }
+}
   </style>
 </head>
 <body>
